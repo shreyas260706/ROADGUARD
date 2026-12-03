@@ -1,0 +1,26 @@
+# Core ML & Computer Vision
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.3.0
+opencv-python-headless>=4.9.0
+Pillow>=10.2.0
+
+# Web App & Visualization
+streamlit>=1.38.0
+plotly>=5.22.0
+folium>=0.17.0
+streamlit-folium>=0.22.0
+
+# Data & Utilities
+numpy>=2.3.5,<3.0.0
+pandas>=2.2.0
+PyYAML>=6.0.1
+requests>=2.31.0
+remotezip>=0.12.6
+
+# Presentation & PDF Reports
+reportlab>=4.1.0
+python-pptx>=1.0.0
+
+# Testing
+pytest>=8.2.0

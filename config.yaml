@@ -1,0 +1,83 @@
+app:
+  name: ROADGUARD AI
+  subtitle: AI-Powered Road Damage Detection & Infrastructure Monitoring System
+  version: 1.0.0
+  disclaimer: "Academic visual screening prototype only \u2014 not a certified civil-engineering\
+    \ structural or safety assessment."
+model:
+  weights_path: models/best.pt
+  config_path: models/model_config.yaml
+  conf_threshold: 0.25
+  iou_threshold: 0.45
+  imgsz: 640
+  classes:
+    0:
+      code: D00
+      name: Longitudinal Crack
+      weight: 1.0
+      color: '#3B82F6'
+    1:
+      code: D10
+      name: Transverse Crack
+      weight: 2.0
+      color: '#F59E0B'
+    2:
+      code: D20
+      name: Alligator Crack
+      weight: 3.0
+      color: '#F97316'
+    3:
+      code: D40
+      name: Pothole
+      weight: 4.0
+      color: '#EF4444'
+scoring:
+  calibration_k: 101.0
+  calibrated: true
+  thresholds:
+    good_min: 75.0
+    moderate_min: 45.0
+  priority_map:
+    Good: "Low \u2014 Routine Monitoring"
+    Moderate: "Medium \u2014 Scheduled Maintenance"
+    Poor: "High \u2014 Priority Inspection"
+upload:
+  max_image_mb: 25
+  max_video_mb: 150
+  allowed_image_extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  allowed_video_extensions:
+  - mp4
+  - avi
+  - mov
+  - mkv
+  default_frame_interval: 15
+  max_video_frames_to_process: 120
+database:
+  path: database/roadguard.db
+reports:
+  output_dir: reports/generated
+gps:
+  default_center:
+    lat: 28.7041
+    lon: 77.1025
+    label: New Delhi / Rohini (MAIT Campus Area)
+  presets:
+    MAIT Rohini Sector-22, Delhi:
+    - 28.7196
+    - 77.0661
+    Connaught Place, New Delhi:
+    - 28.6315
+    - 77.2167
+    Outer Ring Road, Pitampura, Delhi:
+    - 28.6989
+    - 77.1384
+    NH-48 Gurugram Expressway:
+    - 28.495
+    - 77.0895
+    Noida Sector 62 Arterial Road:
+    - 28.6279
+    - 77.3649

@@ -1,0 +1,11 @@
+# Combined Dataset: RDD2022 India + Annotated Close-up Pothole Dataset
+path: ../data/yolo_merged
+train: images/train
+val: images/val
+
+nc: 4
+names:
+  0: D00
+  1: D10
+  2: D20
+  3: D40

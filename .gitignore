@@ -1,0 +1,27 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datasets & large training runs (keep lightweight demo sample_inputs tracked)
+data/*
+!data/.gitkeep
+!data/sample_inputs/
+*.zip
+*.tar.gz
+training/runs/
+runs/
+yolov8n.pt
+
+# Local runtime DB & generated PDFs
+database/roadguard.db
+reports/generated/*.pdf
+reports/generated/*.png
+reports/generated/*.mp4
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
