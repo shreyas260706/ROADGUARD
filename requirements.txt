@@ -5,7 +5,10 @@ ultralytics>=8.3.0
 opencv-python-headless>=4.9.0
 Pillow>=10.2.0
 
-# Web App & Visualization
+# Web App, API & Visualization
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
 streamlit>=1.38.0
 plotly>=5.22.0
 folium>=0.17.0
